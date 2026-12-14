@@ -1,0 +1,20 @@
+I LIBRI DEL MONDO – SOTTOSOPRA
+
+APERTURA
+Estrai la cartella e apri index.html con Chrome, Edge o Firefox.
+
+MODIFICA
+- content.js contiene le schede delle letture e i testi dei contributi.
+- index.html contiene la struttura delle pagine, i testi introduttivi e le sezioni di inglese, scienze e wordcloud.
+- style.css contiene colori, caratteri, spaziature e disposizione grafica.
+- script.js gestisce l’apertura delle schede delle letture.
+- images contiene le illustrazioni SVG originali incluse nel sito.
+
+IMMAGINI
+Le illustrazioni minimal sono incluse nella cartella images. Le due immagini di Inside Out già presenti nella sezione iniziale sono caricate da siti esterni e richiedono Internet; verifica le condizioni d'uso prima della pubblicazione.
+
+PUBBLICAZIONE GRATUITA
+Puoi pubblicare il sito gratuitamente con GitHub Pages: https://pages.github.com/
+
+NOTA DIDATTICA
+I contributi sono testi-modello da rielaborare con gli studenti. Le parole nella nuvola sono esempi del lessico emotivo in inglese, arabo, francese, spagnolo, ucraino, russo, georgiano, albanese, romeno, urdu, bengalese e hindi.
